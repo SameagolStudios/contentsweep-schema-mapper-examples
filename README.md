@@ -8,7 +8,18 @@ See the [reference client](integrations/schema-mapper/reference_client.py), [add
 
 ## Run the example locally
 
-Python 3.12, Schema Mapper 2.0.0b2 and `mcp==2.3.0` must already be installed in your virtual environment. Run these commands from the repository root on macOS or Linux with the environment active.
+Use Python 3.12 in a new virtual environment. Download the [free local wheel](https://schema.contentsweep.ai/runtime/download) and verify its SHA-256 before installing. Run the following from the example repository root on macOS or Linux.
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+wheel="$(mktemp -d)/contentsweep_schema_mapper-2.0.0b2.post1-py3-none-any.whl"
+curl --fail --silent --show-error --location 'https://schema.contentsweep.ai/runtime/download' -o "$wheel" &&
+  printf '%s  %s\n' '4ea69f778ead38b543ac4df32f4b0b8726ff3d02d47d7bfc048011babb4bd5d8' "$wheel" | shasum -a 256 -c - &&
+  python -m pip install "$wheel" 'mcp==2.3.0'
+```
+
+After the checksum and installation succeed, run the client.
 
 ```sh
 python demo/run.py --mode local --command "$(command -v schema-map-mcp)" --output "$(mktemp -d)"
