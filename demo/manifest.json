@@ -14,8 +14,11 @@
   "setting": "CONTENTSWEEP_SCHEMA_MAPPER_MCP_COMMAND",
   "endpoint": null,
   "runtime_artifact": {
-    "version": "2.0.0b2",
-    "python": ">=3.12"
+    "version": "2.0.0b2.post1",
+    "python": ">=3.12",
+    "filename": "contentsweep_schema_mapper-2.0.0b2.post1-py3-none-any.whl",
+    "url": "https://schema.contentsweep.ai/runtime/download",
+    "sha256": "4ea69f778ead38b543ac4df32f4b0b8726ff3d02d47d7bfc048011babb4bd5d8"
   },
   "skill": "review-schema-mapping",
   "repository": "https://github.com/SameagolStudios/contentsweep-schema-mapper-examples",
