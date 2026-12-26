@@ -1,0 +1,11 @@
+{
+  "name": "contentsweep-schema-mapper",
+  "version": "1.0.1",
+  "description": "Review a flat-file mapping and its scope before using the approved mapping with another delivery.",
+  "author": {
+    "name": "Sameagol Studios",
+    "email": "founder@sameagolstudios.com"
+  },
+  "homepage": "https://schema.contentsweep.ai/",
+  "repository": "https://github.com/SameagolStudios/contentsweep-schema-mapper-examples"
+}
