@@ -1,5 +1,7 @@
 # Schema Mapper examples
 
+[Install for MCP or Gemini CLI](CLIENTS.md) · [Download v1.0.1](https://github.com/SameagolStudios/contentsweep-schema-mapper-examples/releases/tag/v1.0.1) · [Agent skill](skills/review-schema-mapping/SKILL.md)
+
 [Map a vendor CSV without losing leading zeros or decimal precision](docs/map-vendor-csv-exact-values.md). Compare the [input](demo/fixtures/vendor.csv), [reviewed decisions](demo/fixtures/decisions.json) and [expected rows](demo/fixtures/expected.jsonl).
 
 The first row keeps the identifier `000401` and credit limit `123456789012.123456789`. Try the [next delivery](demo/fixtures/later.csv) and the [changed columns](demo/fixtures/drift.csv) to see when the saved mapping needs review.
